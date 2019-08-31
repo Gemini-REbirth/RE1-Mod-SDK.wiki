@@ -4,8 +4,8 @@ Mod-sdk is the extensive mod support implemented into Classic REbirth. It provid
 
 ## Where to start
 * [How to setup a mod](How-to-setup-a-mod)
-* [Manifest file]()
-* [Description file]()
+* [Manifest file](Manifest-file)
+* [Description file](Description-file)
 
 ## Built in mod support
 * [XML files](XML-files)

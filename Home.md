@@ -4,8 +4,8 @@ Mod-sdk is the extensive mod support implemented into Classic REbirth. It provid
 
 ## Where to start
 * [How to setup a mod](https://github.com/Gemini-Loboto3/RE1-Mod-SDK/wiki/How-to-setup-a-mod)
-* [Manifest file](https://github.com/Gemini-Loboto3/RE1-Mod-SDK/wiki/XML-files)
-* [Description file](https://github.com/Gemini-Loboto3/RE1-Mod-SDK/wiki/XML-files)
+* [Manifest file]()
+* [Description file]()
 
 ## Built in mod support
 * [XML files](https://github.com/Gemini-Loboto3/RE1-Mod-SDK/wiki/XML-files)
@@ -13,5 +13,5 @@ Mod-sdk is the extensive mod support implemented into Classic REbirth. It provid
 ## Useful stuff
 * [Debug mode](https://github.com/Gemini-Loboto3/RE1-Mod-SDK/wiki/XML-files)
 * [Developer mode](https://github.com/Gemini-Loboto3/RE1-Mod-SDK/wiki/Developer-mode)
-* [Hotkeys](https://github.com/Gemini-Loboto3/RE1-Mod-SDK/wiki/XML-files)
-* [Mod-sdk tools](https://github.com/Gemini-Loboto3/RE1-Mod-SDK/wiki/XML-files)
+* [Hotkeys](https://github.com/Gemini-Loboto3/RE1-Mod-SDK/wiki/Hotkeys)
+* [Mod-sdk tools]()

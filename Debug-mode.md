@@ -1,4 +1,4 @@
-Debug mode enables quick benchmark functions from within the game to test out how a mod can behave in certain situations or to setup a correct environment.
+Debug mode enables quick benchmark functions from within the game to test out how a mod can behave in certain situations or to setup a correct environment. In order to activate the debug menu, open config.ini, find the `EnableDebug` voice under `[DLL]`, change its value to 1 instead of 0, save the file, and boot the game. When you can move around a room, press the button used for access the configuration screen to bring up the menu.
 
 # Room jump
 Allows to jump in any room in the game. Use the map button to skip a stage.

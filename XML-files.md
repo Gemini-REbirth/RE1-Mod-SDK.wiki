@@ -32,3 +32,27 @@ Strings for the old typewriter screen. Unused since that screen was deprecated.
 
 # save2.xml
 Strings for the new typewriter screen. Use this instead of `save.xml`.
+
+# Tables
+## bgm_xx.xml
+Example:
+```xml
+<Sound>
+    <Entry loop="1">Bgm_00</Entry>
+    <Entry loop="1">Se_01</Entry>
+    <Entry loop="1">Bgm_05</Entry>
+    <Entry loop="0"></Entry>
+</Sound>
+```
+Each `Entry` in this table specifies the name of a BGM sample file. `loop` specifies if the BGM repeats after being played entirely and additionally can specify `start` and `length` attributes to define the range of a loop point, expressed in samples.
+## core_xx.xml, door_xx.xml, player_xx.xml, room_xyy.xml
+Example:
+```xml
+<Sound>
+    <Entry>Knife01</Entry>
+    <Entry>Knife02</Entry>
+    <Entry>Knife03</Entry>
+    [...]
+</Sound>
+```
+Similarly to the BGM tables, these are just a collection of samples for various types of playback.

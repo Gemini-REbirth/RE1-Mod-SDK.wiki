@@ -1,6 +1,7 @@
 `manifest.txt` is the only and most necessary file for mod-sdk to list a mod. It holds all the data necessary to display and retrieve information about a mod.<br />
 
 An example of manifest.txt contents:<br />
+`[MOD]`<br />
 `Name = BIOHAZARD: SPEEDRUNNER EDITION`<br />
 `Title = BIOHAZARD(R) PC`<br />
 `Module = test.dll`<br />
